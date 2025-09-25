@@ -16,6 +16,3 @@ if __name__ == "__main__":
         print(f"Factorial of {number} is {factorial(number)}")
     except ValueError as e:
         print(f"Error: {e}")
-
-# This program calculates the factorial of a given non-negative integer.
-# It prompts the user for input and displays the result.
